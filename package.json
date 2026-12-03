@@ -1,0 +1,36 @@
+{
+  "name": "space-blocks",
+  "version": "0.1.0",
+  "private": true,
+  "license": "PolyForm-Strict-1.0.0",
+  "description": "A light browser rocket-building game: assemble a rocket from parts, program its autopilot with rules, and leave Earth. Player accounts and saves on AWS (Cognito, API Gateway, Lambda, DynamoDB).",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "build:api": "esbuild server/handler.ts --bundle --platform=node --target=node22 --format=esm --minify --external:@aws-sdk/* --outfile=dist-server/index.mjs && esbuild server/preSignUp.ts --bundle --platform=node --target=node22 --format=esm --minify --external:@aws-sdk/* --outfile=dist-server/pre-sign-up.mjs",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "typecheck": "tsc --noEmit",
+    "screenshots": "node scripts/screenshots.mjs"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "3.1160.0",
+    "@aws-sdk/client-dynamodb": "3.1160.0",
+    "@aws-sdk/lib-dynamodb": "3.1160.0",
+    "@vitest/coverage-v8": "2.1.8",
+    "esbuild": "0.21.5",
+    "jsdom": "25.0.1",
+    "playwright": "1.63.0",
+    "typescript": "5.6.3",
+    "vite": "5.4.11",
+    "vite-plugin-singlefile": "2.0.3",
+    "vitest": "2.1.8"
+  },
+  "dependencies": {
+    "@types/three": "0.180.0",
+    "three": "0.180.0"
+  }
+}
