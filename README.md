@@ -11,4 +11,4 @@ Este pacote tem **apenas a parte visual** do jogo Space Blocks, para refazer o d
 
 As regras do jogo (física, voo, piloto automático, missões, contas, servidor e deploy) **não** estão aqui. Por isso o pacote não compila nem roda sozinho: serve para ler e redesenhar.
 
-Licença: PolyForm Strict 1.0.0 (veja `LICENSE`). Uso pessoal e sem fins comerciais; não pode ser vendido, redistribuído, publicado nem modificado.
+Licença: MIT (veja `LICENSE`).

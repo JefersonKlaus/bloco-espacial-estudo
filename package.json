@@ -2,7 +2,7 @@
   "name": "space-blocks",
   "version": "0.1.0",
   "private": true,
-  "license": "PolyForm-Strict-1.0.0",
+  "license": "MIT",
   "description": "A light browser rocket-building game: assemble a rocket from parts, program its autopilot with rules, and leave Earth. Player accounts and saves on AWS (Cognito, API Gateway, Lambda, DynamoDB).",
   "type": "module",
   "scripts": {
